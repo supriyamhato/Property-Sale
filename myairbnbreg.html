@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration - My Airbnb</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #c89d7c; /* Brownish background */
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 450px;
+      background: #fff8f0;
+      margin: 60px auto;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #4a2c2a;
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 6px;
+      color: #333;
+    }
+    input[type="text"], 
+    input[type="email"], 
+    input[type="password"], 
+    input[type="number"] {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 18px;
+      border: 1px solid #bbb;
+      border-radius: 8px;
+      font-size: 14px;
+      outline: none;
+      transition: border 0.3s;
+    }
+    input:focus {
+      border-color: #7b3e19;
+    }
+    .btn {
+      width: 100%;
+      padding: 12px;
+      background: #7b3e19;
+      border: none;
+      border-radius: 8px;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #5a2c13;
+    }
+    p {
+      text-align: center;
+      margin-top: 15px;
+      font-size: 14px;
+    }
+    a {
+      color: #7b3e19;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+    <a href="MYAIRBNB.HTML"><img  style="height: 20px; padding: 5px;" src="https://cdn-icons-png.flaticon.com/512/109/109618.png" alt="image"></a>
+  <div class="container">
+    <h2>Create an Account</h2>
+    <form>
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" placeholder="Enter your full name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <label for="phone">Phone Number:</label>
+      <input type="number" id="phone" placeholder="Enter your phone number" required>
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" placeholder="Enter your password" required>
+
+      <label for="cpassword">Confirm Password:</label>
+      <input type="password" id="cpassword" placeholder="Confirm your password" required>
+
+      <button type="submit" class="btn">Register</button>
+    </form>
+    <p>Already have an account? <a href="login.html">Login here</a></p>
+  </div>
+</body>
+</html>

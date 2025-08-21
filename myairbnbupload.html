@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upload Your Property</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: rgba(156, 113, 73, 0.956);
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 600px;
+      background: rgba(220, 197, 177, 0.889);
+      margin: 50px auto;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+    h2 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 25px;
+    }
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+      color: #444;
+    }
+    input[type="text"], 
+    input[type="number"],
+    textarea, 
+    select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 18px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+      outline: none;
+      transition: border 0.3s;
+    }
+    input:focus, textarea:focus, select:focus {
+      border-color: #007BFF;
+    }
+    textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+    input[type="file"] {
+      margin-bottom: 20px;
+    }
+    .btn {
+      width: 100%;
+      padding: 12px;
+      background: rgba(117, 64, 14, 0.818);
+      border: none;
+      border-radius: 8px;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+    <a href="MYAIRBNB.HTML"><img  style="height: 20px; padding: 5px;" src="https://cdn-icons-png.flaticon.com/512/109/109618.png" alt="image"></a>
+   
+  <div class="container">
+    <h2>Upload Your Property</h2>
+    <form>
+      <label for="title">Property Title:</label>
+      <input type="text" id="title" placeholder="Enter property name" required>
+
+      <label for="price">Price (₹):</label>
+      <input type="number" id="price" placeholder="Enter price" required>
+
+      <label for="location">Location:</label>
+      <input type="text" id="location" placeholder="Enter location" required>
+
+      <label for="type">Property Type:</label>
+      <select id="type" required>
+        <option value="">--Select--</option>
+        <option value="house">House</option>
+        <option value="apartment">Apartment</option>
+        <option value="land">Land</option>
+        <option value="office">Office</option>
+      </select>
+
+      <label for="description">Description:</label>
+      <textarea id="description" placeholder="Write about your property..." required></textarea>
+
+      <label for="image">Upload Image:</label>
+      <input type="file" id="image" accept="image/*" required>
+
+      <button type="submit" class="btn">Submit Property</button>
+    </form>
+  </div>
+</body>
+</html>
